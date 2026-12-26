@@ -1,6 +1,6 @@
 {
-  "short_name": "{{ name }}",
-  "name": "{{ name }}",
+  "short_name": "Snip Text Dashboard",
+  "name": "Snip Text Dashboard",
   "icons": [
     {
       "src": "/dashboard/favicon.ico",
